@@ -1,4 +1,4 @@
-Welcome to the Reptile wiki! Here you can see the reptile features usage.
+Welcome to the Reptile wiki! Here you can see the Reptile's feature usage.
 
 ## Give root to unprivileged users
 
