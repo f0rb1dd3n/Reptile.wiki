@@ -16,7 +16,7 @@ To hide processes: `/reptile/reptile_cmd hide <pid>`
 ## Hide TCP/IP connections
 
 Hide: `/reptile/reptile_cmd conn <IP> <port> hide`
-Unhide: `/reptile/reptile_cmd conn <IP> <port> show`
+<br>Unhide: `/reptile/reptile_cmd conn <IP> <port> show`
 
 ## File content tampering
 
