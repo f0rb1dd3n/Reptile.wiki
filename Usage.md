@@ -6,12 +6,12 @@ To get root privileges just type: `/reptile/reptile_cmd root`
 
 ## Hide files and directories
 
-All files and folders that has `reptile` in the name will be hidden. You can configure that in installation script.
+All files and folders that has `reptile` in the name will be hidden. You can configure this in installation script.
 
 ## Hide processes
 
 To hide processes: `/reptile/reptile_cmd hide <pid>`
-To unhide processes: `/reptile/reptile_cmd show <pid>`
+<br>To unhide processes: `/reptile/reptile_cmd show <pid>`
 
 ## Hide TCP/IP connections
 
