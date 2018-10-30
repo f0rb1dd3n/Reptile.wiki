@@ -46,7 +46,7 @@ The client is MSF-like and its usage is very easy. Run `./client` and just type 
 </p> 
 <br>
 
-There is another two binaries: `listener` and `packet`. The `client` binary will handle `listener` and `packet` but you can use them separately if you want:
+There are another two binaries: `listener` and `packet`. The `client` binary will handle `listener` and `packet` but you can use them separately if you want:
 
 <br>
 <p align="center">
