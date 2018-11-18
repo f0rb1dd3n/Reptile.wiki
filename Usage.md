@@ -6,7 +6,7 @@ To get root privileges just type: `/reptile/reptile_cmd root`
 
 ## Hide files, directories and kernel module
 
-All files and folders that has `reptile` in the name will be hidden. You can configure this in installation script. The following commands hide/unhide files, folders, processes and reptile's kernel module.
+All files and folders that has `reptile` in the name will be hidden. You can configure this in installation script. The following commands hide/unhide files, folders, processes and kernel module.
 
 To hide: `/reptile/reptile_cmd hide`
 <br>To unhide: `/reptile/reptile_cmd show`
