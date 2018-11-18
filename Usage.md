@@ -4,9 +4,19 @@ Welcome to the Reptile wiki! Here you can see the Reptile's feature usage.
 
 To get root privileges just type: `/reptile/reptile_cmd root`
 
+## Hide Module
+
+To hide reptile's kernel module: `/reptile/reptile_cmd hide-module`
+<br>To unhide reptile's kernel module: `/reptile/reptile_cmd show-module`
+
 ## Hide files and directories
 
 All files and folders that has `reptile` in the name will be hidden. You can configure this in installation script.
+
+To hide files and folders: `/reptile/reptile_cmd hide`
+<br>To unhide files and folders: `/reptile/reptile_cmd show`
+
+**Warning: If you unhide files and folders, then you will unhide processes!**
 
 ## Hide processes
 
