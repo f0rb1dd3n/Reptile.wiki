@@ -16,10 +16,18 @@ To hide: `/reptile/reptile_cmd hide`
 To hide processes: `/reptile/reptile_cmd hide <pid>`
 <br>To unhide processes: `/reptile/reptile_cmd show <pid>`
 
-## Hide TCP/IP connections
+## Hide TCP connections
 
-Hide: `/reptile/reptile_cmd conn <IP> <port> hide`
-<br>Unhide: `/reptile/reptile_cmd conn <IP> <port> show`
+Hide: `/reptile/reptile_cmd tcp <IP> <port> hide`
+<br>Unhide: `/reptile/reptile_cmd tcp <IP> <port> show`
+
+## Hide UDP connections
+
+Hide: `/reptile/reptile_cmd udp <IP> <port> hide`
+<br>Unhide: `/reptile/reptile_cmd udp <IP> <port> show`
+
+**Note: By default, TCP and UDP hiding feature are hiding all connections to an IP and 
+disregarding PORT. If you really want to hide specific connections considering PORT, go to the code and uncomment it on a if statement.**
 
 ## File content tampering
 
