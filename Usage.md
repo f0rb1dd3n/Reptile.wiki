@@ -47,6 +47,7 @@ The backdoor is a reverse shell triggered by a magic packet sent via TCP, UDP or
 
 Compiling:
 ```
+apt install libreadline-dev 
 ./setup client
 ```
 The client is MSF-like and its usage is very easy. Run `./client` and just type `help` to see the commands.
