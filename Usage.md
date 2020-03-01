@@ -21,8 +21,8 @@ To hide processes: `/reptile/reptile_cmd hide <pid>`
 Hide: `/reptile/reptile_cmd conn <IP> hide`
 <br>Unhide: `/reptile/reptile_cmd conn <IP> show`
 
-**Note: By default, TCP and UDP hiding feature are hiding all connections to an IP and 
-disregarding PORT. If you really want to hide specific connections considering PORT, go to the code and see some comments in Connectoin hooks.**
+**Note:** By default, TCP and UDP hiding feature are hiding all connections to an IP and 
+disregarding PORT. If you really want to hide specific connections considering PORT, go to the code and see some comments in Connectoin hooks.
 
 ## File content tampering
 
@@ -36,4 +36,4 @@ You can configure these tags in installation script.
 
 ## Backdoor
 
-See you in the Backdoor section!
+Click in Backdoor section!
