@@ -1,4 +1,4 @@
-Welcome to the Reptile wiki! Here you can see the Reptile's feature usage.
+This **Usage** refers to a local usage to be done in Victim machine
 
 ## Give root to unprivileged users
 
